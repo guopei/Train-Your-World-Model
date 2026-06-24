@@ -1,0 +1,6 @@
+torch>=2.0
+torchvision
+gymnasium[box2d]
+numpy
+pillow
+tqdm

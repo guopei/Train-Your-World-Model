@@ -1,0 +1,15 @@
+[project]
+name = "car-racing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.19.0",
+    "gymnasium[box2d]>=1.3.0",
+    "matplotlib>=3.11.0",
+    "numpy>=2.4.6",
+    "torch>=2.12.0",
+    "torch-fidelity>=0.4.0",
+    "tqdm>=4.68.2",
+]
