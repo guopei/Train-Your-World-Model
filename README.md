@@ -11,3 +11,5 @@ Then:
   python app.py               # local, visit http://localhost:7860
 
 to visualize results.
+
+![](screenshot.png)
